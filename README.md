@@ -6,9 +6,9 @@
 
 Competition: https://make.fun/c/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=game-character-yelp
 
-## The entry (143 characters, 153 UTF-8 bytes)
+## The entry (166 characters, 176 UTF-8 bytes)
 
-> ★☆☆☆☆ He hoards 300 potions "for the final boss," then dies to a rat holding every one. I respawned as the loot. Would not be controlled again.
+> ★☆☆☆☆ He hoards 300 potions "for the final boss," then dies to a rat still holding all 300. I respawned as loot he will not use either. Would not be controlled again.
 
 ## Why this line
 
@@ -16,14 +16,15 @@ Competition: https://make.fun/c/u-azazex-your-game-character-s-one-line-yelp-rev
   habit almost every player is guilty of, and the exact count (300) plus the
   player's own excuse in quotes ("for the final boss") makes it specific
   instead of generic.
-- **The joke escalates, then twists:** hoard → die to a rat, inventory still
-  full → the character respawns *as the loot*. The final clause is the sting.
+- **The joke escalates, then twists:** hoard → die to a rat, still holding
+  all 300 → the character respawns *as loot he will not use either*, so the
+  habit bites twice. The final clause is the sting.
 - **Character voice and pettiness:** the review is written by the controlled
   character, in loot/respawn vocabulary, closing with the Yelp verdict
   "Would not be controlled again."
 - **Star rating does work:** the one-star glyphs set the tone before the first
   word, exactly as a Yelp review should.
-- **Economy:** 143 of the allowed 199 characters; every clause earns its
+- **Economy:** 166 of the allowed 199 characters; every clause earns its
   place and nothing needs cutting. Chosen by tournament from 20 candidates
   against the judge's criteria (form, joke, voice, stars, economy).
 
